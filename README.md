@@ -1,16 +1,16 @@
-## Hi there 👋
+# What's up 🚀
 
-<!--
-**aBridge474/aBridge474** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **aBridge474**, a code monkey.
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🤔 Exploring new technologies
+- 🌱 Always learning new things
+
+## Tech
+
+`C++` `Zig` `Rust` `Node.js`
+
+---
+
+_Tests first._
